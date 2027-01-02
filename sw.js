@@ -1,5 +1,5 @@
 // 離線版：平常直接用手機裡存的；這個檔案的版本一變，就整份換新並自動重新整理
-const V='9fdd8aff06',P='trip-note-',C=P+V,A=['manifest.webmanifest','icon-180.png','icon-512.png'];
+const V='e89bc875ee',P='trip-note-',C=P+V,A=['manifest.webmanifest','icon-180.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const r=await fetch('./?v='+V,{cache:'no-store'}),t=await r.clone().text();
  if(!r.ok||!t.includes('data-v="'+V+'"'))throw Error('page not ready'); // 網站還沒換好就先不換，下次再試
